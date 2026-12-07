@@ -21,7 +21,7 @@ function updateLanguage(){
  const replacements={
  '.hero h1':scope+'<br>Question Bank',
  '.intro':(topic==='전체'?'C++, Java and AI':scope)+' lessons and practice questions.<br>Browse and download questions with answers.',
- '.stats':(topic==='전체'?'15 sets · 59 questions':topic==='Java'?'6 sets · 22 questions':topic==='AI'?'3 sets · 16 questions':'6 sets · 21 questions')+' · Questions + answers',
+ '.stats':(topic==='전체'?'20 sets · 77 questions':topic==='Java'?'8 sets · 27 questions':topic==='AI'?'3 sets · 16 questions':'9 sets · 34 questions')+' · Questions + answers',
  '.note':'Extract the ZIP and open 문제.json in Study mode in the matching app. No login, instructor approval or enrollment is required. Save your code locally. If Study mode is missing, update to a version that supports it.',
  'footer a':'Privacy policy'
  };
